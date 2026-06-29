@@ -189,9 +189,13 @@ npm run dev
 
 ## 演示截图
 
-| 登录页 | 提问页 |
+| 登录入口 | 用户提问 |
 |---|---|
-| ![登录页](docs/demo/01-login-page.png) | ![提问页](docs/demo/02-ask-page.png) |
+| ![登录入口](docs/demo/01-login-page.png) | ![用户提问](docs/demo/02-ask-page.png) |
+
+| 坐席工单台 | 管理看板 |
+|---|---|
+| ![坐席工单台](docs/demo/03-ticket-page.png) | ![管理看板](docs/demo/04-dashboard-page.png) |
 
 ## 核心流程
 
